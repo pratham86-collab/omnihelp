@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OmniHelp </title>
+  <link rel="shortcut icon" href="assets/images/logo.png" type="image/x-icon">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/auth.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container">
+
+      <!-- Logo -->
+      <div class="logo"><a href="/"><img src="assets/images/logo.png" alt="" style="width: 200px;"></a></div>
+
+      <!-- Menu -->
+      <nav class="nav-links" id="navLinks">
+        <a href="#features">Features</a>
+        <a href="solution.html">Solutions</a>
+        <a href="pricing.html">Pricing</a>
+        <!-- <a href="#usecase">Demo</a> -->
+        <a href="contact.html">Contact</a>
+
+        <div class="mobile-cta">
+          <a href="login.html" class="btn-outline">Login</a>
+          <a href="javascript:void(0)" class="btn-primary openDemo">Get started</a>
+        </div>
+      </nav>
+
+      <!-- CTA Buttons -->
+      <div class="cta-buttons">
+        <a href="login.html" class="btn-outline">Login</a>
+        <a href="javascript:void(0)" class="btn-primary openDemo">Get Demo</a>
+      </div>
+
+      <!-- Hamburger -->
+      <div class="menu-toggle" id="menuToggle">
+        ☰
+      </div>
+
+    </div>
+  </header>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-wrapper">
+
+      <!-- LEFT CONTENT -->
+      <div class="hero-content">
+        <h1>
+          AI-powered chatbot resolving <span>70–80%</span>
+          of customer queries automatically
+        </h1>
+
+        <p>
+          Deliver instant, 24/7 support across web & WhatsApp
+          with intelligent NLP automation.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="javacript:void(0)" class="btn secondary openDemo">Book a Demo</a>
+        </div>
+      </div>
+
+      <!-- WhatsApp UI -->
+      <div class="whatsapp-ui">
+        <div class="chat-header">
+          <div class="avatar"></div>
+          <div>
+            <strong>OmniHelp Bot</strong>
+            <span>online</span>
+          </div>
+        </div>
+
+        <div class="chat-body" id="chatBody">
+          <div class="msg user">Hi, where is my order?</div>
+
+          <div class="msg bot typing" id="typingMsg">
+            <span class="dots"></span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- tursted logos -->
+  <section class="social-proof">
+
+    <!-- Top Text -->
+    <div class="trust-text">
+      <h2>Trusted by <span>500+</span> businesses worldwide</h2>
+    </div>
+
+    <!-- Logo Marquee -->
+    <div class="logo-marquee">
+      <div class="logo-track">
+        <img src="assets/images/google.png" />
+        <img src="assets/images/Amazon logo.png" />
+        <img src="assets/images/microsoft.png" />
+        <img src="assets/images/slack.png" />
+        <img src="assets/images/airbnb.png" />
+
+        <!-- Duplicate for smooth loop -->
+        <img src="assets/images/google.png" />
+        <img src="assets/images/Amazon logo.png" />
+        <img src="assets/images/microsoft.png" />
+        <img src="assets/images/slack.png" />
+        <img src="assets/images/airbnb.png" />
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats">
+      <div class="stat">
+        <h2>80%</h2>
+        <p>Queries Automated</p>
+      </div>
+
+      <div class="stat">
+        <h2>3x</h2>
+        <p>Faster Response</p>
+      </div>
+
+      <div class="stat">
+        <h2>24/7</h2>
+        <p>Availability</p>
+      </div>
+    </div>
+
+  </section>
+  <!-- Features -->
+  <section class="features" id="features">
+
+    <div class="container features-wrapper">
+
+      <!-- LEFT SIDE FEATURES -->
+      <div class="features-list">
+
+        <div class="feature active">
+          <span>🤖</span>
+          <div>
+            <h3>AI Chatbot Automation</h3>
+            <p>Handles FAQs instantly</p>
+          </div>
+        </div>
+
+        <div class="feature">
+          <span>🧠</span>
+          <div>
+            <h3>NLP Understanding</h3>
+            <p>Intent classification & entity extraction</p>
+          </div>
+        </div>
+
+        <div class="feature">
+          <span>🔗</span>
+          <div>
+            <h3>CRM Integration</h3>
+            <p>Sync with ticket systems</p>
+          </div>
+        </div>
+
+        <div class="feature">
+          <span>💬</span>
+          <div>
+            <h3>Multi-Channel Support</h3>
+            <p>Website + WhatsApp + Messenger</p>
+          </div>
+        </div>
+
+        <div class="feature">
+          <span>📊</span>
+          <div>
+            <h3>Analytics Dashboard</h3>
+            <p>Insights & performance tracking</p>
+          </div>
+        </div>
+
+        <div class="feature">
+          <span>🔁</span>
+          <div>
+            <h3>Smart Escalation</h3>
+            <p>Transfer to human agents with context</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- RIGHT SIDE PREVIEW -->
+      <div class="feature-preview">
+        <h2>AI Chatbot Automation</h2>
+        <p>
+          Automatically resolves repetitive queries with high accuracy,
+          reducing support workload and improving response time.
+        </p>
+
+        <div class="preview-box">
+          🤖 Bot replying instantly to customer queries...
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- product section -->
+  <section class="multi-channel">
+
+    <div class="container">
+
+      <!-- Heading -->
+      <div class="section-header">
+        <h2>Engage customers anywhere they are</h2>
+        <p>Seamlessly connect across all major communication channels</p>
+      </div>
+
+      <!-- Chat UI Showcase -->
+      <div class="channels">
+
+        <!-- Website Chat -->
+        <div class="channel web">
+          <div class="chat-header">Website Chat</div>
+          <div class="chat-body">
+            <p class="user">Need help with pricing?</p>
+            <p class="bot">Sure! Let me guide you 💡</p>
+          </div>
+        </div>
+
+        <!-- WhatsApp -->
+        <div class="channel whatsapp">
+          <div class="chat-header">WhatsApp</div>
+          <div class="chat-body">
+            <p class="user">Order status?</p>
+            <p class="bot">Arriving tomorrow 🚚</p>
+          </div>
+        </div>
+
+        <!-- Messenger -->
+        <div class="channel messenger">
+          <div class="chat-header">Messenger</div>
+          <div class="chat-body">
+            <p class="user">Can I return?</p>
+            <p class="bot">Yes within 7 days ✅</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+  <!-- How it works -->
+  <section class="how-it-works">
+
+    <div class="hand-container">
+
+      <!-- Heading -->
+      <div class="section-header">
+        <h2>How OmniHelp Works</h2>
+        <p>From query to resolution in seconds</p>
+      </div>
+
+      <!-- Steps -->
+      <div class="steps">
+
+        <div class="step">
+          <div class="icon">👤</div>
+          <h3>User Query</h3>
+          <p>User sends a message</p>
+        </div>
+
+        <div class="step">
+          <div class="icon">🧠</div>
+          <h3>NLP Processing</h3>
+          <p>Understands intent & context</p>
+        </div>
+
+        <div class="step">
+          <div class="icon">🤖</div>
+          <h3>Bot Response</h3>
+          <p>Answers using knowledge base</p>
+        </div>
+
+        <div class="step">
+          <div class="icon">🔁</div>
+          <h3>Smart Escalation</h3>
+          <p>Transfers to human if needed</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- handover section -->
+  <section class="handover">
+
+    <div class="container handover-wrapper">
+
+      <!-- LEFT: CHAT UI -->
+      <div class="handover-chat">
+
+        <div class="chat-box">
+          <p class="bot">I'm not able to resolve this 😔</p>
+          <p class="bot">Connecting you to a human agent...</p>
+
+          <div class="handover-line">🔁 Handover in progress</div>
+
+          <p class="agent">Hi! I’ve reviewed your issue. Let me help you 👍</p>
+        </div>
+
+      </div>
+
+      <!-- RIGHT: CONTENT -->
+      <div class="handover-content">
+
+        <h2>Seamless Handover to Human Agents</h2>
+
+        <p class="subtitle">
+          When AI can’t solve it, humans take over instantly — without breaking the conversation.
+        </p>
+
+        <ul class="handover-points">
+          <li>✅ Full conversation context shared</li>
+          <li>✅ No repetition for the user</li>
+          <li>✅ Faster and smoother resolution</li>
+        </ul>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- architecture -->
+  <section class="architecture">
+
+    <div class="arch-container">
+
+      <!-- Heading -->
+      <div class="section-header">
+        <h2>OmniHelp Architecture</h2>
+        <p>Powerful AI pipeline working behind the scenes</p>
+      </div>
+
+      <!-- Flow Diagram -->
+      <div class="arch-flow">
+
+        <div class="arch-box">👤<span>User</span></div>
+        <div class="arrow"></div>
+
+        <div class="arch-box">💬<span>Chat Interface</span></div>
+        <div class="arrow"></div>
+
+        <div class="arch-box highlight">🧠<span>NLP Engine</span></div>
+        <div class="arrow"></div>
+
+        <div class="arch-box">⚙️<span>Backend</span></div>
+        <div class="arrow"></div>
+
+        <div class="arch-box">🗄️<span>CRM / Database</span></div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-logo-desc">
+        <div class="logo" style="margin-bottom: 10px;">
+          <img src="assets/images/logo.png" alt="OmniHelp Logo">
+        </div>
+        <p>Your trusted AI-powered chat solution helping businesses resolve queries faster and smarter.</p>
+      </div>
+      <!-- Columns -->
+      <div class="footer-columns">
+
+        <div class="footer-column">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="#features">Features</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <!-- <li><a href="#">Integrations</a></li> -->
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="solution.html">Solutions</a></li>
+            <!-- <li><a href="#">Careers</a></li> -->
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Resources</h4>
+          <ul>
+            <!-- <li><a href="#">Blog</a></li> -->
+            <li><a href="contact.html">Help Center</a></li>
+            <li><a href="#">Docs</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Extras: Social + Email -->
+
+
+      <div class="footer-bottom">
+        <p>© 2026 OmniHelp. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="demo-overlay" id="demoOverlay"></div>
+
+  <!-- Side Popup -->
+  <div class="demo-popup" id="demoPopup">
+
+    <!-- Header -->
+    <div class="popup-header">
+      <h3>Book a Demo</h3>
+      <span id="closeDemo">&times;</span>
+    </div>
+
+    <!-- Form -->
+    <form class="demo-form" id="demoForm">
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email Address" required>
+      <input type="phone" id="phone" maxlength="10" placeholder="Phone Number" required>
+
+
+      <textarea placeholder="Your Message" required></textarea>
+
+      <button type="submit">Request Demo</button>
+
+      <div class="success-message" id="successMsg">
+        ✅ Your request has been submitted successfully.
+      </div>
+    </form>
+
+  </div>
+  <script>
+    $(document).ready(function () {
+      $('.openDemo').on('click', function (e) {
+        e.preventDefault();
+        $('#demoPopup').addClass('active');
+        $('#demoOverlay').addClass('active');
+      });
+
+      // CLOSE POPUP
+      function closePopup() {
+        $('#demoPopup').removeClass('active');
+        $('#demoOverlay').removeClass('active');
+      }
+
+      $('#closeDemo, #demoOverlay').on('click', function () {
+        closePopup();
+      });
+
+      // FORM SUBMIT
+      $('#demoForm').on('submit', function (e) {
+        e.preventDefault();
+
+        $('#successMsg').addClass('active');
+        this.reset();
+
+        setTimeout(function () {
+          $('#successMsg').removeClass('active');
+          closePopup();
+        }, 5000);
+      });
+    })
+    document.getElementById("phone").addEventListener("input", function () {
+      this.value = this.value.replace(/[^0-9]/g, "");
+    });
+
+    const toggle = document.getElementById("menuToggle");
+    const nav = document.getElementById("navLinks");
+
+    toggle.addEventListener("click", () => {
+      nav.classList.toggle("active");
+    });
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener("click", function (e) {
+        e.preventDefault();
+
+        const target = document.querySelector(this.getAttribute("href"));
+        const offset = 100; // header height
+
+        const bodyRect = document.body.getBoundingClientRect().top;
+        const elementRect = target.getBoundingClientRect().top;
+        const elementPosition = elementRect - bodyRect;
+        const offsetPosition = elementPosition - offset;
+
+        window.scrollTo({
+          top: offsetPosition,
+          behavior: "smooth"
+        });
+      });
+    });
+
+    setTimeout(() => {
+      const typingMsg = document.getElementById("typingMsg");
+
+      typingMsg.classList.remove("typing");
+      typingMsg.textContent = "Your order will arrive tomorrow 🚚";
+
+      setTimeout(() => {
+        const chatBody = document.getElementById("chatBody");
+
+        const userMsg = document.createElement("div");
+        userMsg.className = "msg user";
+        userMsg.textContent = "Can I return it?";
+
+        const botMsg = document.createElement("div");
+        botMsg.className = "msg bot";
+        botMsg.textContent = "Yes, within 7 days ✅";
+
+        chatBody.appendChild(userMsg);
+        chatBody.appendChild(botMsg);
+
+      }, 2000);
+
+    }, 2000);
+    const features = document.querySelectorAll(".feature");
+    const title = document.querySelector(".feature-preview h2");
+    const desc = document.querySelector(".feature-preview p");
+
+    const data = [
+      "Automatically resolves repetitive queries...",
+      "Understands user intent using NLP models...",
+      "Seamlessly integrates with CRM systems...",
+      "Supports multiple communication channels...",
+      "Provides real-time analytics insights...",
+      "Escalates complex queries to human agents..."
+    ];
+
+    features.forEach((item, index) => {
+      item.addEventListener("click", () => {
+        document.querySelector(".active").classList.remove("active");
+        item.classList.add("active");
+
+        title.textContent = item.querySelector("h3").textContent;
+        desc.textContent = data[index];
+      });
+    });
+  </script>
+  <!-- <script src="script.js"></script> -->
+</body>
+
+</html>
